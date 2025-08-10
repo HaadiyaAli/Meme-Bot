@@ -1,0 +1,10 @@
+# never upload secrets
+.env
+
+# python artifacts
+__pycache__/
+*.pyc
+
+# editor/OS clutter
+.vscode/
+.DS_Store
